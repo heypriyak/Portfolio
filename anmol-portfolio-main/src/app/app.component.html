@@ -1,0 +1,12 @@
+<div [ngClass]="darkModeService.darkModeSignel()" @reveal>
+  <div class="bg-white dark:bg-gray-900 min-h-screen">
+    <!-- Header -->
+    <app-header />
+    <!-- Content -->
+    <div class="pt-20">
+      <router-outlet></router-outlet>
+    </div>
+    <!-- Footer -->
+    <app-footer />
+  </div>
+</div>
